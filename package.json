@@ -43,7 +43,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
     "firebase-admin": "^14.5.0",
-    "firebase-tools": "^15.34.1",
+    "firebase-tools": "^16.0.1",
     "oxlint": "^1.88.0",
     "sharp": "^0.35.5",
     "tsx": "^4.23.15",
